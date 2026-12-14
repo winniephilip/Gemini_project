@@ -5,4 +5,19 @@ adk deploy agent_engine --project=$PROJECT_ID --region=$LOCATION_ID --display_na
 
 
 
+#ADK SDK deployment:
+
+remote_agent =. client.agent_engine.create(agent=local_agent,
+config={
+    "display_name": "Order Support_Agent",
+    "min_instance": 1,
+    "max_instance":10,
+    "resource_limit":{"cpu":"4","memory":"8Gi"}
+})
+
+
+
+
+
+
 
