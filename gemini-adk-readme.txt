@@ -16,6 +16,8 @@ config={
 })
 
 
+#remote_agent.api_resource.name retuens the resource path, and string details can be used for registration.
+
 
 
 
