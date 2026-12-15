@@ -128,6 +128,12 @@ synthesis_agent = Agent(
   - Internal Knoledge Repot:{internal_response}
   - External Web Search findinsg: {external_web_search_response}
   - Extermal KB findings:{external_kb_response}
+
+  Provide a structured resolution report with:
+  - Source atribution
+  -Sumamry of issue
+  - recommended action Strps(clear, numbered)
+  - references(Internal docs, bugs, extrenal links)
   """,
   
 )
